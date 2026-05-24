@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4fff4;
+}
+
+/* Navbar */
+
+nav{
+    background-color: #2e8b57;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero */
+
+.hero{
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.hero button{
+    padding: 15px 30px;
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Cards */
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.card{
+    background-color: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 0px 10px gray;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3{
+    margin-top: 15px;
+}
+
+.card p{
+    padding: 10px;
+}
+
+/* Video */
+
+.video-section{
+    text-align: center;
+    padding: 50px;
+}
+
+.video-section iframe{
+    width: 80%;
+    max-width: 700px;
+    border-radius: 15px;
+}.card:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: darkgreen;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+html{
+    scroll-behavior: smooth;
+}body{
+    background: linear-gradient(to right, #d4fc79, #96e6a1);
+}
+
+/* Footer */
+
+footer{
+    background-color: #2e8b57;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        .contact-container{
+            width: 60%;
+            margin: 50px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+        }
+
+        input, textarea{
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid gray;
+        }
+
+        button{
+            padding: 15px;
+            background-color: #2e8b57;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        iframe{
+            width: 100%;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1>Healthy Food Blog</h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="tips.html">Tips</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Title -->
+    <section class="hero">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Send us your healthy lifestyle suggestions.
+        </p>
+
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-container">
+
+        <form action="mailto:healthyfood@gmail.com" method="post">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea rows="5" placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <!-- Map -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18"
+            height="300"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+    </section>
+<footer>
+    <p>Healthy Food Blog © 2026</p>
+    <p>Instagram | YouTube | Email</p>
+</footer>
+</body>
+</html>
